@@ -37,8 +37,3 @@ Ejemplo de cuerpo para crear un animal:
 ```json
 { "nombre": "Simba", "edad": 4, "tipo": "León" }
 ```
-
-## Capturas
-
-<!-- Agrega aquí una captura de Postman con las peticiones funcionando -->
-# APIZOOLOGICO
